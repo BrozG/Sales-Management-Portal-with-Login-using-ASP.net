@@ -1,0 +1,37 @@
+# Visual Studio and ASP.NET artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+packages/
+TestResults/
+_ReSharper*/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.vbproj.user
+*.userprefs
+
+# Build and publish outputs
+*.cache
+*.log
+*.pdb
+*.publishsettings
+*.pubxml.user
+*.dbmdl
+*.bak
+*.tmp
+*.svclog
+*.ncb
+*.sdf
+*.opensdf
+*.ldf
+*.mdf
+
+# Source control and tooling leftovers
+*.vspscc
+*.vssscc
+*.pidb

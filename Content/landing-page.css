@@ -1,0 +1,235 @@
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Space Grotesk","Segoe UI",Arial,sans-serif;
+    font-weight: 700;
+}
+
+.topnav {
+    font-size: 14px; 
+}
+
+.lead {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.intro-header {
+    position: relative;
+    padding-top: 50px; /* If you're making other pages, make sure there is 50px of padding to make sure the navbar doesn't overlap content! */
+    padding-bottom: 50px;
+    text-align: center;
+    color: #f8f8f8;
+    background: linear-gradient(140deg, #111827 0%, #1f2937 50%, #0f172a 100%);
+    background-size: cover;
+}
+
+.intro-message {
+    position: relative;
+    padding-top: 20%;
+    padding-bottom: 20%;
+}
+
+.intro-message > h1 {
+    margin: 0;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+    font-size: 5em;
+    font-family: "Newsreader","Space Grotesk","Segoe UI",Arial,sans-serif;
+}
+
+.intro-divider {
+    width: 400px;
+    border-top: 1px solid rgba(248,248,248,0.9);
+    border-bottom: 1px solid rgba(0,0,0,0.3);
+}
+
+.intro-summary {
+    max-width: 760px;
+    margin: 20px auto 0;
+    font-size: 1.05em;
+    line-height: 1.7;
+    color: rgba(248,248,248,0.88);
+}
+
+.intro-subtitle {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    margin-top: 10px;
+    color: rgba(248,248,248,0.7);
+}
+
+.intro-meta {
+    margin-top: 18px;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+    opacity: 0.9;
+}
+
+.intro-role {
+    padding-right: 12px;
+    border-right: 1px solid rgba(248,248,248,0.5);
+}
+
+.intro-date {
+    padding-left: 12px;
+}
+
+.intro-message > h3 {
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+}
+
+@media(max-width:767px) {
+    .intro-message {
+        padding-bottom: 15%;
+    }
+
+    .intro-message > h1 {
+        font-size: 3em;
+    }
+
+    ul.intro-social-buttons > li {
+        display: block;
+        margin-bottom: 20px;
+        padding: 0;
+    }
+
+    ul.intro-social-buttons > li:last-child {
+        margin-bottom: 0;
+    }
+
+    .intro-divider {
+        width: 100%;
+    }
+}
+
+.network-name {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.content-section-a {
+    padding: 50px 0;
+    background-color: #f8f8f8;
+}
+
+.content-section-b {
+    padding: 50px 0;
+    border-top: 1px solid #e7e7e7;
+    border-bottom: 1px solid #e7e7e7;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading-spacer {
+    float: left;
+    width: 200px;
+    border-top: 3px solid #e7e7e7;
+}
+
+.banner {
+    padding: 100px 0;
+    color: #f8f8f8;
+    background: url(../img/banner-bg.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.banner h2 {
+    margin: 0;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+    font-size: 3em;
+}
+
+.banner ul {
+    margin-bottom: 0;
+}
+
+.banner-social-buttons {
+    float: right;
+    margin-top: 0;
+}
+
+@media(max-width:1199px) {
+    ul.banner-social-buttons {
+        float: left;
+        margin-top: 15px;
+    }
+}
+
+@media(max-width:767px) {
+    .banner h2 {
+        margin: 0;
+        text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+        font-size: 3em;
+    }
+
+    ul.banner-social-buttons > li {
+        display: block;
+        margin-bottom: 20px;
+        padding: 0;
+    }
+
+    ul.banner-social-buttons > li:last-child {
+        margin-bottom: 0;
+    }
+}
+
+footer {
+    padding: 50px 0;
+    background-color: #f8f8f8;
+}
+
+.dashboard-section {
+    padding: 45px 0 60px;
+    background: linear-gradient(180deg, #f7f7f7 0%, #e9e9e9 100%);
+}
+
+.dashboard-grid {
+    margin-top: 5px;
+}
+
+.dashboard-card {
+    margin-bottom: 24px;
+    padding: 22px 18px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 14px;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.1);
+    min-height: 210px;
+}
+
+.dashboard-card h4 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    color: #111827;
+    font-weight: 600;
+}
+
+.dashboard-card p {
+    min-height: 72px;
+    color: #4b4b4b;
+}
+
+.dashboard-card .btn {
+    min-width: 110px;
+    border-radius: 999px;
+}
+
+p.copyright {
+    margin: 15px 0 0;
+}
